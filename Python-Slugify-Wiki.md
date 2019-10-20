@@ -26,3 +26,8 @@ There are few gotchas that may be good to know about, especially when migrating 
 
 ### Contribution
 - Please make sure you raise your PR against the `staging` branch as changelog and versioning must be sorted out prior to merge into master.
+
+### Forking
+- python-slugify is the name of this package, it keeps track of versioning internally. Please refrain from forking the package and publishing to pypi under `python-slugify2` or `python-slugify3`. 
+- It will confuse people, it infringes on this package, etc.
+- I encourage you to contribute to this package instead to avoid fragmentation 
