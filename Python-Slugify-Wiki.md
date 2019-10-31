@@ -31,3 +31,7 @@ There are few gotchas that may be good to know about, especially when migrating 
 - python-slugify is the name of this package, it keeps track of versioning internally. Please refrain from forking the package and publishing to pypi under `python-slugify2` or `python-slugify3`. 
 - It will confuse people, it infringes on this package, etc.
 - I encourage you to contribute to this package instead to avoid fragmentation 
+
+### Python Support
+- We disable test for Python versions that are no longer officially supported, however, the package may still work with those versions. 
+- Python 2.7 will be lose official support on January 1, 2020, and we will remove it from our tests then. 
