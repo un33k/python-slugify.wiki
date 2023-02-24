@@ -15,6 +15,10 @@ There are few gotchas that may be good to know about, especially when migrating 
 ### License
 - This package is under the [MIT](https://github.com/un33k/python-slugify/blob/master/LICENSE) license.  This package by default installs `text-unidecode`. But you can instead use `unidecode`.  ([Install Options](https://github.com/un33k/python-slugify#notice))
 
+#### Notes on GPL dependencies
+Though the dependencies may be GPL licensed, python-slugify itself is not considered a derivative work and will remain under the MIT license.
+If you wish to avoid installation of any GPL-licensed packages, please note that the default dependency text-unidecode explicitly lets you choose to use the [Artistic License](https://opensource.org/license/artistic-perl-1-0-2/) instead. Use without concern.
+
 ### Versioning 
 - This package is called `python-slugify` and it keeps its version within the package itself and not in the name. If you see `python-slugify2` or `python-slugify3` etc, they are unauthorized clones.  Please make sure you and your IDE install `python-slugify` in order to get the latest updates. 
 
