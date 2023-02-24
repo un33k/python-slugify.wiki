@@ -19,20 +19,39 @@ There are few gotchas that may be good to know about, especially when migrating 
 Though the dependencies may be GPL licensed, python-slugify itself is not considered a derivative work and will remain under the MIT license.
 If you wish to avoid installation of any GPL-licensed packages, please note that the default dependency text-unidecode explicitly lets you choose to use the [Artistic License](https://opensource.org/license/artistic-perl-1-0-2/) instead. Use without concern.
 
+#### Notes on `Unidecode`
+The `unidecode` package is believed to be more advanced than `text-unidecode`, especially regarding some ambiguous charters. 
+
+`Unidecode`:
+
+`𝙎` -> `s`<br/>
+`𝘽` -> `b`<br/>
+`Input text`: `Drake - WizKid Kyla - One Dance (𝙎𝙇𝙊𝙒𝙀𝘿 + 𝙍𝙀𝙑𝙀𝙍𝘽)`<br/>
+`Output slug`: `drake-wizkid-kyla-one-dance-slowed-reverb`
+
+`text-unidecode`:
+
+`𝙎` -> ` `<br/>
+`𝘽` -> ` `<br/>
+`Input text`: `Drake - WizKid Kyla - One Dance (𝙎𝙇𝙊𝙒𝙀𝘿 + 𝙍𝙀𝙑𝙀𝙍𝘽)`<br/>
+`Output slug`: `drake-wizkid-kyla-one-dance`
+
+[more info](https://github.com/un33k/python-slugify/pull/125)
+
 ### Versioning 
-- This package is called `python-slugify` and it keeps its version within the package itself and not in the name. If you see `python-slugify2` or `python-slugify3` etc, they are unauthorized clones.  Please make sure you and your IDE install `python-slugify` in order to get the latest updates. 
+- This package is called `python-slugify` and keeps its version within the package itself and not in the name. If you see `python-slugify2` or `python-slugify3` etc, they are unauthorized clones.  Please make sure you and your IDE install `python-slugify` in order to get the latest updates. 
 
 ### Pretranslation options
 - To pre-translate some characters, you can use `replacements` params. (https://github.com/un33k/python-slugify/issues/85)
 
 ### Contribution
-- Please make sure you raise your PR against the `staging` branch as changelog and versioning must be sorted out prior to merge into master.
+- Please make sure you raise your PR against the `staging` branch as changelog and versioning must be sorted out prior to merging into master.
 
 ### Forking
-- python-slugify is the name of this package, it keeps track of versioning internally. Please refrain from forking the package and publishing to pypi under `python-slugify2` or `python-slugify3`. 
+- python-slugify is the name of this package, it keeps track of versioning internally. Please refrain from forking the package and publishing it to pypi under `python-slugify2` or `python-slugify3`. 
 - It will confuse people, it infringes on this package, etc.
 - I encourage you to contribute to this package instead to avoid fragmentation 
 
 ### Python Support
 - We disable test for Python versions that are no longer officially supported, however, the package may still work with those versions. 
-- Python 2.7 will be lose official support on January 1, 2020, and we will remove it from our tests then. 
+- Python 2.7 will lose official support on January 1, 2020, and we will remove it from our tests then. 
