@@ -1,7 +1,35 @@
-Welcome to the python-slugify wiki!
-====
+# Welcome to the python-slugify wiki!
 
-There are few gotchas that may be good to know about, especially when migrating from other packages, etc
+### To raise a PR:
+
+1. Clone the repo on your system
+```
+git clone git@github.com:un33k/python-slugify.git
+```
+
+2. Make a branch for your fix or enhancement or new feature
+```
+git checkout ci; git merge master; git checkout -b feat/<somename>
+```
+
+3. Finish your code and test
+```
+python test
+```
+
+4. Verify syntax changes
+```
+bash format.sh
+```
+
+5. Commit your code, and push
+```
+git add .; git commit -am "reason of commit"; git push
+```
+
+6. Go to GitHub and raise a PR against the CI branch of the main repository
+
+# -------------------
 
 ### Migrating form `awesome-slugify` 
 - Entity decoding is fully disabled only if you specify all three options (entities=False, hexadecimal=False, decimal=False) (https://github.com/un33k/python-slugify/issues/79)
