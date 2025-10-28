@@ -82,4 +82,3 @@ The `unidecode` package is believed to be more advanced than `text-unidecode`, e
 
 ### Python Support
 - We disable test for Python versions that are no longer officially supported, however, the package may still work with those versions. 
-- Python 2.7 will lose official support on January 1, 2020, and we will remove it from our tests then. 
